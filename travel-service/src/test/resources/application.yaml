@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: travel-service
+  config:
+    import: ""
+  cloud:
+    config:
+      enabled: false
+    discovery:
+      enabled: false
+  jpa:
+    open-in-view: false

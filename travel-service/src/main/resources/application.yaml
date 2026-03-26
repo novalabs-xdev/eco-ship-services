@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: travel-service
+  profiles:
+    default: dev
+  config:
+    import: "optional:configserver:http://localhost:8888"
+  jpa:
+    open-in-view: false

@@ -9,6 +9,14 @@ spring:
     config:
       server:
         git:
-          default-label:
-          uri:
+          uri: https://github.com/novalabs-xdev/eco-ship-config-repository.git
+          default-label: main
+    discovery:
+      enabled: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, refresh
 
